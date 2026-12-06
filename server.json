@@ -1,10 +1,23 @@
 {
-  "$schema": "https://modelcontextprotocol.io/schemas/server.json",
-  "name": "rss-mcp",
-  "description": "Local MCP server for RSS/Atom feeds — fetch and parse without cloud middle.",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bartosz-kuc/honest-rss-mcp",
+  "title": "RSS and Atom Feeds",
+  "description": "Local MCP server for RSS/Atom feeds: fetch and parse without a cloud middle.",
   "repository": {
     "url": "https://github.com/bartosz-kuc/honest-rss-mcp",
     "source": "github"
   },
-  "version": "0.1.0"
+  "websiteUrl": "https://github.com/bartosz-kuc/honest-rss-mcp",
+  "version": "0.2.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "honest-rss-mcp",
+      "version": "0.2.0",
+      "runtimeHint": "uvx",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
 }
