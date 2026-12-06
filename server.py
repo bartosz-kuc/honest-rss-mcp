@@ -1,3 +1,5 @@
+# SPDX-FileCopyrightText: 2026 Bartosz Kuć
+# SPDX-License-Identifier: MIT
 """rss-mcp — MCP server for RSS and Atom feeds.
 
 Fetches, parses, and filters RSS 1.0/2.0 and Atom feeds using the standard
